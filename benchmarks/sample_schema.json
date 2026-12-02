@@ -1,0 +1,17 @@
+{
+  "dataset_version": "0.1-draft",
+  "language": "vi",
+  "tasks": [
+    {
+      "id": "vi_mh_001",
+      "category": "multi_hop_reasoning",
+      "domain": "vietnamese_geography_history",
+      "prompt": "Mẫu câu hỏi suy luận nhiều bước kiểm tra tính nhất quán sự kiện và ràng buộc logic.",
+      "reference_constraints": [
+        "must_verify_entity_relation",
+        "no_unsupported_dates"
+      ],
+      "error_labels": ["E1", "E2", "E3", "E4"]
+    }
+  ]
+}
